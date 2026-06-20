@@ -1,0 +1,29 @@
+:root {
+  --Btn-bg: #f54748;
+  --Span-red: #f54748;
+}
+
+.span-red {
+  color: var(--Span-red);
+}
+
+.span-yellow {
+  color: rgb(151, 151, 24);
+}
+
+.heart-div i{
+    color: var(--Btn-bg);
+}
+
+.heart-div span{
+    background: antiquewhite;
+    
+}
+
+.pg1-btn1{
+    background-color: var(--Btn-bg);
+}
+
+.crds1{
+  background-image: linear-gradient(180deg, var(#FFFFFF), var(#F54748));
+}
